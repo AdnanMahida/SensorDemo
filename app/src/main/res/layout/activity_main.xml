@@ -1,0 +1,221 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/gray"
+    tools:context=".presentation.main.MainActivity">
+
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/toolbar"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:background="@color/white"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:menu="@menu/item_menu"
+        app:title="Sensor Demo" />
+
+    <androidx.appcompat.widget.AppCompatTextView
+        android:id="@+id/emptyTV"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:gravity="center"
+        android:padding="24dp"
+        android:text="@string/empty_state"
+        android:textColor="@color/textSecondary"
+        android:textSize="14sp"
+        android:visibility="visible"
+        app:layout_constraintBottom_toTopOf="@+id/bottomControlCL"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/toolbar" />
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/readingRV"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:clipToPadding="false"
+        android:paddingStart="12dp"
+        android:paddingEnd="12dp"
+        android:paddingBottom="12dp"
+        android:visibility="gone"
+        app:layout_constraintBottom_toTopOf="@+id/bottomControlCL"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/toolbar"
+        tools:itemCount="5"
+        tools:listitem="@layout/item_reading"
+        tools:visibility="visible" />
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/bottomControlCL"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/bg_top_rounded_corner"
+        android:elevation="5dp"
+        android:padding="12dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent">
+
+        <View
+            android:id="@+id/topView"
+            android:layout_width="48dp"
+            android:layout_height="3dp"
+            android:layout_marginTop="3dp"
+            android:background="@drawable/bg_input_rounded_gray"
+            android:backgroundTint="#CDCFD0"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/labelA1TV"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="12dp"
+            android:layout_marginTop="8dp"
+            android:fontFamily="sans-serif-medium"
+            android:gravity="center"
+            android:text="■ Sensor-A1"
+            android:textColor="@color/sensorA1"
+            android:textSize="12sp"
+            app:layout_constraintEnd_toStartOf="@id/labelA2TV"
+            app:layout_constraintHorizontal_weight="1"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/topView" />
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/labelA2TV"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:fontFamily="sans-serif-medium"
+            android:gravity="center"
+            android:text="■ Sensor-A2"
+            android:textColor="@color/sensorA2"
+            android:textSize="12sp"
+            app:layout_constraintEnd_toStartOf="@id/labelA3TV"
+            app:layout_constraintHorizontal_weight="1"
+            app:layout_constraintStart_toEndOf="@id/labelA1TV"
+            app:layout_constraintTop_toTopOf="@id/labelA1TV" />
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/labelA3TV"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="12dp"
+            android:fontFamily="sans-serif-medium"
+            android:gravity="center"
+            android:text="■ Sensor-A3"
+            android:textColor="@color/sensorA3"
+            android:textSize="12sp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_weight="1"
+            app:layout_constraintStart_toEndOf="@id/labelA2TV"
+            app:layout_constraintTop_toTopOf="@id/labelA1TV" />
+
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/statusDotTV"
+            android:layout_width="12dp"
+            android:layout_height="12dp"
+            android:background="@drawable/circle__indior"
+            android:backgroundTint="@color/colorStopped"
+            app:layout_constraintBottom_toBottomOf="@+id/statusTV"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="@+id/statusTV" />
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/statusTV"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="8dp"
+            android:layout_marginTop="8dp"
+            android:fontFamily="sans-serif-medium"
+            android:text="@string/status_idle"
+            android:textColor="@color/textPrimary"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toStartOf="@id/readingCountTV"
+            app:layout_constraintStart_toEndOf="@id/statusDotTV"
+            app:layout_constraintTop_toBottomOf="@+id/labelA1TV" />
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/readingCountTV"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="@color/textSecondary"
+            android:textSize="11sp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="@id/statusTV"
+            tools:text="0 readings" />
+
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/apiSuccessTV"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:textColor="@color/colorSuccess"
+            android:textSize="12sp"
+            app:layout_constraintEnd_toStartOf="@id/apiFailureTV"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/statusTV"
+            tools:text="API ✓ 0" />
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/apiFailureTV"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:textColor="@color/colorError"
+            android:textSize="12sp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toEndOf="@id/apiSuccessTV"
+            app:layout_constraintTop_toTopOf="@id/apiSuccessTV"
+            tools:text="API ✗ 0" />
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/apiResponseTV"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:ellipsize="end"
+            android:maxLines="2"
+            android:textColor="@color/colorError"
+            android:textSize="12sp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/apiSuccessTV"
+            tools:text="API Error" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/clearBtn"
+            style="@style/CustomMaterialButtonStyle"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:layout_marginEnd="6dp"
+            android:text="@string/btn_clear"
+            app:layout_constraintEnd_toStartOf="@id/startStopBtn"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/apiResponseTV" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/startStopBtn"
+            style="@style/CustomMaterialButtonStyle"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="6dp"
+            android:text="@string/btn_start"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toEndOf="@id/clearBtn"
+            app:layout_constraintTop_toTopOf="@id/clearBtn" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

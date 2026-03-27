@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="colorPrimary">#1565C0</color>
+    <color name="colorPrimaryVariant">#0D47A1</color>
+    <color name="colorOnPrimary">#FFFFFF</color>
+    <color name="colorError">#C62828</color>
+    <color name="colorSuccess">#2E7D32</color>
+    <color name="colorRunning">#2E7D32</color>
+    <color name="colorStopped">#757575</color>
+    <color name="background">#F5F5F5</color>
+    <color name="textPrimary">#212121</color>
+    <color name="textSecondary">#757575</color>
+    <color name="sensorA1">#1976D2</color>
+    <color name="sensorA2">#388E3C</color>
+    <color name="sensorA3">#7B1FA2</color>
+    <color name="levelHighBg">#FFCDD2</color>
+    <color name="levelHighFg">#C62828</color>
+    <color name="levelMediumBg">#FFF9C4</color>
+    <color name="levelMediumFg">#F57F17</color>
+    <color name="levelLowBg">#BBDEFB</color>
+    <color name="levelLowFg">#1565C0</color>
+    <color name="gray">#E8E8E8</color>
+</resources>

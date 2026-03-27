@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">SensorDemo</string>
+
+    <string name="btn_start">Start Sensors</string>
+    <string name="btn_stop">Stop Sensors</string>
+    <string name="btn_clear">Clear</string>
+    <string name="status_idle">Not Started — Tap to start button to start</string>
+    <string name="empty_state">To Start Sensor press start button</string>
+</resources>

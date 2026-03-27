@@ -1,0 +1,169 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="6dp">
+
+    <View
+        android:id="@+id/sensorStringView"
+        android:layout_width="5dp"
+        android:layout_height="0dp"
+        android:background="@color/sensorA1"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <androidx.appcompat.widget.AppCompatTextView
+        android:id="@+id/sensorIdTV"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="10dp"
+        android:layout_marginTop="10dp"
+        android:fontFamily="sans-serif-bold"
+        android:textColor="@color/sensorA1"
+        android:textSize="13sp"
+        app:layout_constraintEnd_toStartOf="@id/levelTV"
+        app:layout_constraintStart_toEndOf="@id/sensorStringView"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:text="Sensor-A1" />
+
+    <androidx.appcompat.widget.AppCompatTextView
+        android:id="@+id/levelTV"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="10dp"
+        android:background="@drawable/level__bg"
+        android:fontFamily="sans-serif-bold"
+        android:paddingStart="8dp"
+        android:paddingTop="2dp"
+        android:paddingEnd="8dp"
+        android:paddingBottom="2dp"
+        android:textSize="11sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@id/sensorIdTV"
+        tools:text="High" />
+
+
+    <androidx.appcompat.widget.AppCompatTextView
+        android:id="@+id/valueLabelTV"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:text="Value"
+        android:textColor="@color/textSecondary"
+        android:textSize="9sp"
+        app:layout_constraintEnd_toStartOf="@id/ceilLabelTV"
+        app:layout_constraintHorizontal_weight="1"
+        app:layout_constraintStart_toStartOf="@id/sensorIdTV"
+        app:layout_constraintTop_toBottomOf="@id/sensorIdTV" />
+
+    <androidx.appcompat.widget.AppCompatTextView
+        android:id="@+id/ceilLabelTV"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:text="Ceil"
+        android:textColor="@color/textSecondary"
+        android:textSize="9sp"
+        app:layout_constraintEnd_toStartOf="@id/floorLabelTV"
+        app:layout_constraintHorizontal_weight="1"
+        app:layout_constraintStart_toEndOf="@id/valueLabelTV"
+        app:layout_constraintTop_toTopOf="@id/valueLabelTV" />
+
+    <androidx.appcompat.widget.AppCompatTextView
+        android:id="@+id/floorLabelTV"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:text="Floor"
+        android:textColor="@color/textSecondary"
+        android:textSize="9sp"
+        app:layout_constraintEnd_toStartOf="@id/scoreLabelTV"
+        app:layout_constraintHorizontal_weight="1"
+        app:layout_constraintStart_toEndOf="@id/ceilLabelTV"
+        app:layout_constraintTop_toTopOf="@id/valueLabelTV" />
+
+    <androidx.appcompat.widget.AppCompatTextView
+        android:id="@+id/scoreLabelTV"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:text="Score"
+        android:textColor="@color/textSecondary"
+        android:textSize="9sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_weight="1"
+        app:layout_constraintStart_toEndOf="@id/floorLabelTV"
+        app:layout_constraintTop_toTopOf="@id/valueLabelTV" />
+
+    <androidx.appcompat.widget.AppCompatTextView
+        android:id="@+id/valueTV"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:fontFamily="sans-serif-medium"
+        android:gravity="center"
+        android:text="52"
+        android:textColor="@color/textPrimary"
+        android:textSize="14sp"
+        app:layout_constraintEnd_toEndOf="@id/valueLabelTV"
+        app:layout_constraintStart_toStartOf="@id/valueLabelTV"
+        app:layout_constraintTop_toBottomOf="@id/valueLabelTV" />
+
+    <androidx.appcompat.widget.AppCompatTextView
+        android:id="@+id/ceilTV"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:fontFamily="sans-serif-medium"
+        android:gravity="center"
+        android:text="7"
+        android:textColor="@color/textPrimary"
+        android:textSize="14sp"
+        app:layout_constraintEnd_toEndOf="@id/ceilLabelTV"
+        app:layout_constraintStart_toStartOf="@id/ceilLabelTV"
+        app:layout_constraintTop_toTopOf="@id/valueTV" />
+
+    <androidx.appcompat.widget.AppCompatTextView
+        android:id="@+id/floorTV"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:fontFamily="sans-serif-medium"
+        android:gravity="center"
+        android:text="6"
+        android:textColor="@color/textPrimary"
+        android:textSize="14sp"
+        app:layout_constraintEnd_toEndOf="@id/floorLabelTV"
+        app:layout_constraintStart_toStartOf="@id/floorLabelTV"
+        app:layout_constraintTop_toTopOf="@id/valueTV" />
+
+    <androidx.appcompat.widget.AppCompatTextView
+        android:id="@+id/scoreTV"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:fontFamily="sans-serif-medium"
+        android:gravity="center"
+        android:text="78%"
+        android:textColor="@color/textPrimary"
+        android:textSize="14sp"
+        app:layout_constraintEnd_toEndOf="@id/scoreLabelTV"
+        app:layout_constraintStart_toStartOf="@id/scoreLabelTV"
+        app:layout_constraintTop_toTopOf="@id/valueTV" />
+
+
+    <androidx.appcompat.widget.AppCompatTextView
+        android:id="@+id/timestampTV"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="10dp"
+        android:layout_marginTop="4dp"
+        android:layout_marginBottom="8dp"
+        android:text="12:34:56.789"
+        android:textColor="@color/textSecondary"
+        android:textSize="10sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="@id/sensorIdTV"
+        app:layout_constraintTop_toBottomOf="@id/valueTV" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
+
